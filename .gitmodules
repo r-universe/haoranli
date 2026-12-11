@@ -11,3 +11,6 @@
 [submodule "RidgeLRGLH"]
 	path = RidgeLRGLH
 	url = https://github.com/haoranli/ridgelrglh
+[submodule "spikedGLHT"]
+	path = spikedGLHT
+	url = https://github.com/haoranli/spikedglht
